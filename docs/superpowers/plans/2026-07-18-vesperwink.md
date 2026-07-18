@@ -61,11 +61,13 @@ Call `codex_app__load_workspace_dependencies` and record the returned Python exe
 
 Expected: all hatch-pet tests pass before any generated visual is accepted.
 
-- [ ] **Step 3: Add the transient-run ignore rule**
+- [ ] **Step 3: Add the workflow scratch ignore rules**
 
-Create `.gitignore` containing exactly:
+Ensure `.gitignore` contains these rules:
 
 ```gitignore
+.worktrees/
+.superpowers/
 work/
 ```
 
